@@ -1,0 +1,1 @@
+[卡片写作](https://github.com/zilongxuan001/openmind/wiki/CardWriting)
