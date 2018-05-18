@@ -135,4 +135,4 @@
 
 
 
-  出处：[像纳博科夫一样写作：卡片创作法](http://mp.weixin.qq.com/s/4H_OhoXXC-hiVw5mehqfsQ)
+  出处：（网站）笨方法学写作,作者:陈素封,2016-11-21,[像纳博科夫一样写作：卡片创作法](http://mp.weixin.qq.com/s/4H_OhoXXC-hiVw5mehqfsQ)
