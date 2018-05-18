@@ -1,1 +1,1 @@
-[Home]()
+[Home](https://github.com/zilongxuan001/openmind/wiki)
